@@ -1,0 +1,72 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>AVA de estudo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+    <section id="cad">
+        <h1>AVA de estudo</h1>
+        <p>Informe seus dados. Você vai estudar um conteúdo do seu curso, responder 10 questões e depois revisar.</p>
+        <label>Nome<input type="text" id="nome" maxlength="80"></label>
+        <label>Curso na faculdade<input type="text" id="curso" maxlength="80" placeholder="Ex.: Ciência da Computação"></label>
+        <button id="go">Gerar conteúdo</button>
+        <p id="msg" role="status"></p>
+        <button class="sec" id="fixo" hidden>Usar aula pronta de Lógica de Programação</button>
+    </section>
+
+    <section id="aula" hidden>
+        <h1 id="titulo"></h1>
+        <div id="antes"></div>
+        <button id="iniciar">Iniciar avaliação</button>
+    </section>
+
+    <section id="quiz" hidden>
+        <progress id="pg" max="10"></progress>
+        <p id="num"></p>
+        <h2 id="q"></h2>
+        <div id="ops"></div>
+        <button class="sec" id="ant">Anterior</button>
+        <button id="prox">Próxima</button>
+    </section>
+
+    <section id="res" hidden>
+        <h1 id="nota"></h1>
+        <p id="resumo"></p>
+
+        <div class="tb">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Questão</th>
+                        <th>Resultado</th>
+                        <th>Tempo</th>
+                        <th>Trocas</th>
+                    </tr>
+                </thead>
+                <tbody id="tab"></tbody>
+            </table>
+        </div>
+
+        <h2>Revisão das respostas</h2>
+        <div id="rev"></div>
+
+        <h2>Para aprofundar</h2>
+        <div id="depois"></div>
+
+        <label>Dados para análise (JSON)
+            <textarea id="json" rows="7" readonly></textarea>
+        </label>
+
+        <button id="copy">Copiar dados</button>
+        <button class="sec" id="novo">Novo aluno</button>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
